@@ -9,6 +9,8 @@
 - **Anyway** - *В любом случае / Как бы то ни было*
 - **Literally** - *Буквально / Прямо-таки*
 - **Eventually** - *В конце концов / Со временем*
+- **Spreads** - *Распространение*
+- **Knowledge** - *Знания*
 
 ---
 
@@ -24,6 +26,13 @@
 - **Permission** - [pərˈmɪʃn] - *Права доступа (как в `chmod`)*
 - **Framework** - [ˈfreɪmwɜːrk] - *Фреймворк / Готовый каркас для разработки*
 * **Out of memory** - [aʊt̬ əv ˈmeməri]- *ООМ / Переполение ОЗУ*
+* **Upstream / Downstream** - (апстрим / даунстрим)
+- **Acked-by / Reviewed-by / Tested-by** - (теги в ядре)
+- **RFC (Request for Comments)** - (запрос на обсуждение)
+- **LGTM (Looks Good To Me)** - (выглядит хорошо)
+- **NACK** - (отказ)
+- **Boilerplate** - (шаблонный код)
+- **Edge case** - (граничный случай)
 
 ---
 

@@ -1,3 +1,6 @@
 {
-  "cssTheme": "Obsidianite"
+  "cssTheme": "Obsidian Nord",
+  "showRibbon": true,
+  "theme": "obsidian",
+  "accentColor": "#2e377f"
 }
