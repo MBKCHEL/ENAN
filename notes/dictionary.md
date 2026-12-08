@@ -9,7 +9,9 @@
 - **Anyway** - *В любом случае / Как бы то ни было*
 - **Literally** - *Буквально / Прямо-таки*
 - **Eventually** - *В конце концов / Со временем*
-- **Spread** - *Распространение*
+- **To spread (verb)** - Распространять (to spread knowledge).
+- **Spread (noun)** - Распространение (the spread of knowledge).
+- **Dissemination (noun)** - Распространение (более формальное слово, часто используется для информации/знаний, например _"dissemination of knowledge"
 - **Knowledge** - *Знания*
 
 ---
